@@ -51,7 +51,7 @@ export default function Offices() {
                   221B Baker Street
                 </div>
                 <div className="text-[#234B65] text-md lg:text-xl">
-                  Marylebone Road, Regent's Park
+                  Marylebone Road, Regent&apos;s Park
                 </div>
                 <div className="text-[#234B65] text-md lg:text-xl">
                   London, UK

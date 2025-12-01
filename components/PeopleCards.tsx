@@ -29,11 +29,11 @@ export default function PeopleCard({
   info: string;
   social: Social;
 }) {
+  // eslint-disable-next-line react-hooks/purity
   photo = `/images/skulls/skull${Math.floor(Math.random() * 6) + 1}.avif`;
   const [isTouch, setIsTouch] = useState(false);
   useEffect(() => {
     if (typeof window !== "undefined") {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
       setIsTouch(navigator.maxTouchPoints > 0);
     }
   }, []);
